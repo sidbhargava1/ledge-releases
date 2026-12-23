@@ -5,6 +5,27 @@
     <link>https://raw.githubusercontent.com/sidbhargava1/ledge-releases/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Ledge 1.1.0</title>
+      <pubDate>Wed, 23 Dec 2026 16:19:40 +0000</pubDate>
+      <sparkle:version>1.1.0</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.4</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>The drawer has a new look: a narrow strip of square pictures that floats just in from the edge of your screen.</li>
+<li>It slides in, and the newest screenshots follow it.</li>
+<li>A new screenshot appears at the top while the drawer is open, and the others move down.</li>
+<li>Rest the pointer on a screenshot to see it larger.</li>
+<li>Once you have clicked one, the arrow keys move through them and show each one larger.</li>
+<li>The note about iCloud folders now waits behind the word Note at the top of the strip.</li>
+<li>Settings, setup and the menu-bar icon are new too.</li>
+<li>Ledge no longer offers to turn off the Mac's floating preview. If you turned it off with Ledge, Settings has a Turn Back On button.</li>
+<li>With Reduce Motion on, the drawer fades instead of sliding.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/ledge-releases/releases/download/v1.1.0/Ledge-1.1.0.dmg" length="1672014" type="application/octet-stream" sparkle:edSignature="yn4XqDvkoXifPJGEC+iKqhQldxT1pOoJUMOlVD2S6xp621xwefWakHzsA2bogG2c9emUWjD9CT5uAzS63qEyAw=="/>
+    </item>
+    <item>
       <title>Ledge 1.0.2</title>
       <pubDate>Wed, 23 Dec 2026 14:47:30 +0000</pubDate>
       <sparkle:version>1.0.2</sparkle:version>
