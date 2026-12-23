@@ -5,6 +5,21 @@
     <link>https://raw.githubusercontent.com/sidbhargava1/ledge-releases/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Ledge 1.0.1</title>
+      <pubDate>Wed, 23 Dec 2026 12:58:11 +0000</pubDate>
+      <sparkle:version>1.0.1</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.4</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>If turning off the floating thumbnail from the drawer does not work, the message now stays and says so, and you can try again.</li>
+<li>The drawer now stays on the same display if you change its edge or your display setup while it is opening.</li>
+<li>The buttons in setup no longer move when an error message appears.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/ledge-releases/releases/download/v1.0.1/Ledge-1.0.1.dmg" length="1563994" type="application/octet-stream" sparkle:edSignature="6xqrMNG8EFmcEPXN3RN4dY+OXMLIvvIuw5ODDdpwsalI8x8YM3IqgabI8B2FEDyCX53V+mjhMUMA/nQcjkKuDA=="/>
+    </item>
+    <item>
       <title>Ledge 1.0.0</title>
       <pubDate>Wed, 23 Dec 2026 05:39:29 +0000</pubDate>
       <sparkle:version>1.0.0</sparkle:version>
