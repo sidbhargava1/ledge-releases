@@ -5,6 +5,21 @@
     <link>https://raw.githubusercontent.com/sidbhargava1/ledge-releases/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Ledge 1.0.2</title>
+      <pubDate>Wed, 23 Dec 2026 14:47:30 +0000</pubDate>
+      <sparkle:version>1.0.2</sparkle:version>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.4</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Double-click a screenshot to see it larger.</li>
+<li>You can also right-click it and choose Quick Look, the first item in the menu.</li>
+<li>To close the preview, click its close button, or press Space if your pointer is still over the drawer.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/ledge-releases/releases/download/v1.0.2/Ledge-1.0.2.dmg" length="1564752" type="application/octet-stream" sparkle:edSignature="uRfHzKEYogjADrONSYlCPJxEVyg3r6MDxo4rS95Yq2tlA9yE0o9yz+91q82x75TOOol+xsxYAr7TojOnQ++ODQ=="/>
+    </item>
+    <item>
       <title>Ledge 1.0.1</title>
       <pubDate>Wed, 23 Dec 2026 12:58:11 +0000</pubDate>
       <sparkle:version>1.0.1</sparkle:version>
